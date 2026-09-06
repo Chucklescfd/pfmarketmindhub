@@ -126,7 +126,10 @@ export const sendTestEmail = createServerFn({ method: "POST" })
         accept: "application/json",
       },
       body: JSON.stringify({
-        sender: { name: "PF NEXUS", email: ADMIN_EMAIL },
+        sender: {
+          name: "PF NEXUS",
+          email: process.env["BREVO_SENDER_EMAIL"] || ADMIN_EMAIL,
+        },
         to: [{ email: recipient }],
         subject: "PF NEXUS — test email",
         textContent:

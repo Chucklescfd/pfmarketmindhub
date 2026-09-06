@@ -33,7 +33,13 @@ function resolveMode(): PaystackMode {
 /** Reads and validates the Paystack configuration. Call inside handlers only. */
 export function getPaystackConfig(): PaystackConfig {
   const mode = resolveMode();
-  const key = (process.env["PAYSTACK_SECRET_KEY"] ?? "").trim();
+  // Accept either a single PAYSTACK_SECRET_KEY or mode-specific keys.
+  const modeKey =
+    mode === "live"
+      ? process.env["PAYSTACK_SECRET_LIVE_KEY"]
+      : process.env["PAYSTACK_SECRET_TEST_KEY"];
+  const key = (process.env["PAYSTACK_SECRET_KEY"] ?? modeKey ?? "").trim();
+
 
   if (!key) {
     return {
