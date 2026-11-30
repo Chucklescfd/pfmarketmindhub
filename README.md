@@ -1,26 +1,24 @@
-# PF MARKET MIND
+# PF NEXUS — Project Repository
 
-Create a very minimal, premium coming-soon landing page for an upcoming Prop Firm Comparison Directory. It should intentionally feel almost empty and mysterious, NOT like a conventional marketing landing page. Center the content both horizontally and vertically. Exact visible text: “UPCOMING PROP FIRM COMPARISON DIRECTORY” as the main headline, “STAY TUNED” beneath it, and “BIG IDEAS LOADING...” beneath that. Use an elegant off-white/light neutral background with near-black text, lots of empty space, sophisticated modern typography, no navigation, logo, images, cards, buttons, forms, social links, or footer. Add only a subtle page-load fade-in and a very subtle animation to the loading dots. Make it excellent on desktop and mobile, with the headline wrapping naturally on small screens. Keep the implementation simple, fast, and polished. No functionality is needed yet.
+This repository is associated with the PF Nexus platform and its waitlist.
 
-This project was built with [Lovable](https://lovable.dev).
+## Live projects
 
-**Live app**: https://pfmarketmindhub.lovable.app
+- **PF Nexus:** https://pfnexus.lovable.app
+- **PF Nexus Waitlist:** https://pfnexuswaitlist.lovable.app
 
-## Build with Lovable
+## Repository preview
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/89312d6b-e2ec-4124-a5e9-487dd633166b).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+The original Lovable preview associated with this repository is:
+https://pfmarketmindhub.lovable.app
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+This project was built with [Lovable](https://lovable.dev). Changes made in the Lovable editor are synchronized with this GitHub repository.
+
+For local development, install Node.js and npm, then run:
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
